@@ -40,7 +40,7 @@ Contributions are welcome — please open a pull request when new relevant work 
 Each of the **85 included studies** is listed once, under the primary explainability method it uses. `[[Code]]` links are shown for the **27 studies** that released source code.
 
 ### Attention-based
-*34 studies*
+*35 studies*
 
 **A multimodal Alzheimer's disease diagnosis model with fusion of cross-modal attention and graph attention** \
 *Shengbin Liang, Yuting Chen, Yitong Zhang, Weiwei Liu, Yunhui Li, Canyu Liang, Chenxi Ma, Feng Gu* \
@@ -211,6 +211,11 @@ Each of the **85 included studies** is listed once, under the primary explainabi
 *Junbo Ma, Xiaofeng Zhu, Defu Yang, Jiazhou Chen, Guorong Wu* \
 [Medical Image Computing and Computer Assisted Intervention – MICCAI 2020 2020] \
 [[Paper](https://doi.org/10.1007/978-3-030-59728-3_38)]
+
+**Alzheimer’s disease classification based on brain region-to-sample graph convolutional network** \
+*Zhi Yang, Wenya Liu, Haitao Gan, Zhongwei Huang, Ran Zhou, Ming Shi* \
+[Biomedical Signal Processing and Control 2024] \
+[[Paper](https://doi.org/10.1016/j.bspc.2024.106589)]
 
 ---
 
@@ -405,7 +410,7 @@ Each of the **85 included studies** is listed once, under the primary explainabi
 ---
 
 ### Other / unspecified
-*19 studies*
+*18 studies*
 
 **Anatomy-Guided Multimodal Graph Networks for Alzheimer’s Disease: Integrative Analysis of Cross-Modal Brain Connectivity Signatures** \
 *Wenzheng Hu, Zhenghua Guan, Peng Yang, Jiaqiang Li, Yi Liu, Shushen Gan, Tuo Cai, Ao Zhang, Tengda Zhang, Junlong Qu, Shaolong Wang, Gege Cai, Xiang Dong, Tianfu Wang, Baiying Lei* \
@@ -446,11 +451,6 @@ Each of the **85 included studies** is listed once, under the primary explainabi
 *Xinyue Yan, Xianfu Zhang, Shengxiang Xia* \
 [Neurocomputing 2025] \
 [[Paper](https://doi.org/10.1016/j.neucom.2024.129025)]
-
-**Alzheimer’s disease classification based on brain region-to-sample graph convolutional network** \
-*Zhi Yang, Wenya Liu, Haitao Gan, Zhongwei Huang, Ran Zhou, Ming Shi* \
-[Biomedical Signal Processing and Control 2024] \
-[[Paper](https://doi.org/10.1016/j.bspc.2024.106589)]
 
 **Jointly constrained group sparse connectivity representation improves early diagnosis of Alzheimer’s disease on routinely acquired T1-weighted imaging-based brain network** \
 *Chuanzhen Zhu, Honglun Li, Zhiwei Song, Minbo Jiang, Limei Song, Lin Li, Xuan Wang, Qiang Zheng* \
