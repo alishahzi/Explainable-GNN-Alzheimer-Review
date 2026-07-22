@@ -1,6 +1,6 @@
-# Awesome Explainable Graph Neural Networks for Alzheimer’s Disease
+# Explainable Graph Neural Networks for Alzheimer’s Disease
 
-[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-success.svg)](https://creativecommons.org/licenses/by/4.0/) ![Studies](https://img.shields.io/badge/Included%20studies-85-1f77b4) ![Reporting](https://img.shields.io/badge/Reporting-PRISMA--ScR-2F5597)
+[![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-success.svg)](https://creativecommons.org/licenses/by/4.0/) ![Studies](https://img.shields.io/badge/Included%20studies-85-1f77b4) ![Reporting](https://img.shields.io/badge/Reporting-PRISMA--ScR-2F5597)
 
 > A curated, continuously updated collection of peer-reviewed studies applying **explainable graph neural networks (GNNs)** to **Alzheimer’s disease and mild cognitive impairment** neuroimaging — charting the explainability methods used, the brain biomarkers they surface, and their clinical interpretability.
 
@@ -27,10 +27,10 @@ Contributions are welcome — please open a pull request when new relevant work 
   - [Attention-based](#attention-based)
   - [Interpretable pooling / readout](#interpretable-pooling--readout)
   - [Gradient-based (Grad-CAM / saliency)](#gradient-based-grad-cam--saliency)
-  - [GNNExplainer / SubgraphX](#gnnexplainer--subgraphx)
+  - [GNNExplainer](#gnnexplainer)
   - [Perturbation / masking](#perturbation--masking)
-  - [SHAP / surrogate](#shap--surrogate)
-  - [Counterfactual / causal](#counterfactual--causal)
+  - [SHAP](#shap)
+  - [Causal](#causal)
   - [Other / unspecified](#other--unspecified)
 - [Datasets](#datasets)
 - [How studies are organized](#how-studies-are-organized)
@@ -304,7 +304,7 @@ Each of the **85 included studies** is listed once, under the primary explainabi
 
 ---
 
-### GNNExplainer / SubgraphX
+### GNNExplainer
 *5 studies*
 
 **Graph neural networks for electroencephalogram analysis: Alzheimer's disease and epilepsy use cases** \
@@ -374,7 +374,7 @@ Each of the **85 included studies** is listed once, under the primary explainabi
 
 ---
 
-### SHAP / surrogate
+### SHAP
 *2 studies*
 
 **Siamese DenseNet: Unveiling interpretable insights in Alzheimer’s disease (AD) detection through structural MRI with explainable artificial intelligence (XAI)** \
@@ -389,7 +389,7 @@ Each of the **85 included studies** is listed once, under the primary explainabi
 
 ---
 
-### Counterfactual / causal
+### Causal
 *2 studies*
 
 **Interpretable Causal Feature Selection with GCN for Early Diagnosis of Alzheimer’s Disease** \
@@ -506,7 +506,7 @@ Each of the **85 included studies** is listed once, under the primary explainabi
 
 ## Datasets
 
-Public and institutional cohorts drawn on by the 85 included studies (non-mutually-exclusive; several studies combine cohorts).
+Publicly available datasets drawn on by the 85 included studies (non-mutually-exclusive; several studies combine datasets).
 
 - **ADNI** — 75 studies [[Paper](https://doi.org/10.1212/WNL.0b013e3181cb3e25)] [[Access Data](https://adni.loni.usc.edu)]
 - **OASIS** — 6 studies [[Paper](https://doi.org/10.1101/2019.12.13.19014902)] [[Access Data](https://www.oasis-brains.org)]
@@ -517,11 +517,10 @@ Public and institutional cohorts drawn on by the 85 included studies (non-mutual
 - **GAAIN** — 1 study [[Access Data](https://www.gaain.org)]
 - **ANMerge** — 1 study [[Paper](https://doi.org/10.1002/trc2.12102)]
 - **BrainLat** — 1 study [[Paper](https://doi.org/10.1038/s41597-023-02806-8)]
-- **In-house / institutional cohorts** (e.g., Xuanwu, Pusan) — 13 studies; access on request from the respective authors
 
 ## How studies are organized
 
-Studies are grouped by their **primary explainability method** (mirroring the review’s taxonomy and Supplementary Table S4). Many studies also use a secondary method and multiple GNN backbones; the full per-study charting (modality, graph type, GNN architecture, all explainability methods, biomarkers, validation, and code/data availability) is provided in the paper’s Supplementary Material (Tables S2–S5).
+Each study is listed once, under its **primary explainability method**, so the per-section counts differ from the non-mutually-exclusive totals in Supplementary Table S4 (where a study using several methods is counted in each). The full per-study charting (modality, graph type, GNN architecture, all explainability methods, biomarkers, validation, and code/data availability) is provided in the paper’s Supplementary Material (Tables S2–S4).
 
 ## License
 
