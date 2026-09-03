@@ -1,26 +1,8 @@
-# Explainable Graph Neural Networks for Alzheimer’s Disease
+# Explainable Graph Neural Networks in Alzheimer’s Disease Neuroimaging
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-success.svg)](https://creativecommons.org/licenses/by/4.0/) ![Studies](https://img.shields.io/badge/Included%20studies-85-1f77b4) ![Reporting](https://img.shields.io/badge/Reporting-PRISMA--ScR-2F5597)
 
-> A curated, continuously updated collection of peer-reviewed studies applying **explainable graph neural networks (GNNs)** to **Alzheimer’s disease and mild cognitive impairment** neuroimaging — charting the explainability methods used, the brain biomarkers they surface, and their clinical interpretability.
-
-This repository accompanies our PRISMA-ScR scoping review:
-
-**What Do Graph Neural Networks See in the Alzheimer’s Brain? A Scoping Review of Explainability, Biomarkers, and Clinical Translation** \
-*Medical Image Analysis* (under review), 2026
-
-Contributions are welcome — please open a pull request when new relevant work appears.
-
-## Citation
-```bibtex
-@article{ali2026xgnn_ad,
-  title   = {What do graph neural networks see in the {Alzheimer's} brain? {A} scoping review of explainability, biomarkers, and clinical translation},
-  author  = {Ali, Shahzad and Garbarino, Sara and Rosso, Nicola and Piana, Michele and Pardini, Matteo},
-  journal = {Medical Image Analysis},
-  year    = {2026},
-  note    = {Under review}
-}
-```
+A curated list of the 85 peer-reviewed studies included in our PRISMA-ScR scoping review, *Explainable Graph Neural Networks in Alzheimer’s Disease Neuroimaging: A Scoping Review of Methods, Biomarkers, and Clinical Interpretability* (*Medical Image Analysis*, submitted, 2026). Studies are grouped by their primary explainability method. Contributions are welcome — please open a pull request when new relevant work appears.
 
 ## Contents
 - [Papers by explainability method](#papers-by-explainability-method)
@@ -32,8 +14,6 @@ Contributions are welcome — please open a pull request when new relevant work 
   - [SHAP](#shap)
   - [Causal](#causal)
   - [Other / unspecified](#other--unspecified)
-- [Datasets](#datasets)
-- [How studies are organized](#how-studies-are-organized)
 
 ## Papers by explainability method
 
@@ -503,24 +483,6 @@ Each of the **85 included studies** is listed once, under the primary explainabi
 [[Paper](https://doi.org/10.1007/978-3-030-87444-5_3)]
 
 ---
-
-## Datasets
-
-Publicly available datasets drawn on by the 85 included studies (non-mutually-exclusive; several studies combine datasets).
-
-- **ADNI** — 75 studies [[Paper](https://doi.org/10.1212/WNL.0b013e3181cb3e25)] [[Access Data](https://adni.loni.usc.edu)]
-- **OASIS** — 6 studies [[Paper](https://doi.org/10.1101/2019.12.13.19014902)] [[Access Data](https://www.oasis-brains.org)]
-- **AIBL** — 5 studies [[Paper](https://doi.org/10.1017/S1041610209009405)] [[Access Data](https://aibl.org.au)]
-- **TADPOLE** — 3 studies [[Access Data](https://tadpole.grand-challenge.org)]
-- **NACC** — 2 studies [[Paper](https://doi.org/10.1097/WAD.0b013e318142774e)] [[Access Data](https://naccdata.org)]
-- **HCP** — 1 study [[Paper](https://doi.org/10.1016/j.neuroimage.2013.05.041)] [[Access Data](https://www.humanconnectome.org)]
-- **GAAIN** — 1 study [[Access Data](https://www.gaain.org)]
-- **ANMerge** — 1 study [[Paper](https://doi.org/10.1002/trc2.12102)]
-- **BrainLat** — 1 study [[Paper](https://doi.org/10.1038/s41597-023-02806-8)]
-
-## How studies are organized
-
-Each study is listed once, under its **primary explainability method**, so the per-section counts differ from the non-mutually-exclusive totals in Supplementary Table S4 (where a study using several methods is counted in each). The full per-study charting (modality, graph type, GNN architecture, all explainability methods, biomarkers, validation, and code/data availability) is provided in the paper’s Supplementary Material (Tables S2–S4).
 
 ## License
 
