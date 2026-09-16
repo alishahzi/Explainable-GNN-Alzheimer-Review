@@ -23,7 +23,7 @@ Contributions are welcome. Please open a pull request if you identify new releva
 Each of the **85 included studies** is listed once, under the primary explainability method it uses. `[[Code]]` links are shown for the **27 studies** that released source code.
 
 ### Attention-based
-*35 studies*
+*32 studies*
 
 **A multimodal Alzheimer's disease diagnosis model with fusion of cross-modal attention and graph attention** \
 *Shengbin Liang, Yuting Chen, Yitong Zhang, Weiwei Liu, Yunhui Li, Canyu Liang, Chenxi Ma, Feng Gu* \
@@ -49,11 +49,6 @@ Each of the **85 included studies** is listed once, under the primary explainabi
 *T. Rajesh Kumar, Krishna Prakash Arunachalam, V. Deepak, Elangovan Muniyandy* \
 [Biomedical Materials \& Devices 2026] \
 [[Paper](https://doi.org/10.1007/s44174-025-00631-8)]
-
-**Regularized spatio-temporal weighted graph convolution network based on multimodal fusion for mild cognitive impairment detection** \
-*Yanan Wu, Yihong Dong, Yuehan Wu* \
-[Expert Systems with Applications 2026] \
-[[Paper](https://doi.org/10.1016/j.eswa.2025.131003)]
 
 **A Sequential Framework of Graph Neural Networks and Swin Transformers for Alzheimer’s Disease Stage Detection from 3D MRI Images** \
 *Aishee Dutta, Subhayu Ghosh, Nanda Dulal Jana* \
@@ -116,19 +111,14 @@ Each of the **85 included studies** is listed once, under the primary explainabi
 [[Paper](https://doi.org/10.1016/j.array.2025.100415)]
 
 **Multimodal Deep Learning-Based EEG Health Scoring Model for Mild Cognitive Impairment** \
-*X. Wu, others* \
-[MCI EEG Study 2025] \
-[Paper link n/a]
+*X. Wu, Q. Huang, Y. Liu, X. Dong, H. Liu, D. Wen* \
+[IFAC-PapersOnLine 2025] \
+[[Paper](https://doi.org/10.1016/j.ifacol.2025.12.560)]
 
 **RRAECL: A Riemannian manifold graph representation and enhanced contrastive learning framework for label-efficient Alzheimer’s disease diagnosis** \
 *Xuanqi Wang, Yihao Guo, Feng Chen, Tao Liu, Xiaofeng Xie* \
 [Neurocomputing 2025] \
 [[Paper](https://doi.org/10.1016/j.neucom.2025.130409)]
-
-**Two-Dimensional Latent Space Manifold of Brain Connectomes Across the Spectrum of Clinical Cognitive Decline** \
-*Gunes Bayir, Demet Yuksel Dal, Emre Hari, Ulas Ay, Hakan Gurvit, Alkan Kabakcioglu, Burak Acar* \
-[Bioengineering-Basel 2025] \
-[[Paper](https://doi.org/10.3390/bioengineering12080819)]
 
 **Contrastive Graph Pooling for Explainable Classification of Brain Networks** \
 *Jiaxing Xu, Qingtian Bian, Xinhang Li, Aihu Zhang, Yiping Ke, Miao Qiao, Wei Zhang, Wei Khang Jeremy Sim, Balázs Gulyás* \
@@ -194,13 +184,6 @@ Each of the **85 included studies** is listed once, under the primary explainabi
 *Junbo Ma, Xiaofeng Zhu, Defu Yang, Jiazhou Chen, Guorong Wu* \
 [Medical Image Computing and Computer Assisted Intervention – MICCAI 2020 2020] \
 [[Paper](https://doi.org/10.1007/978-3-030-59728-3_38)]
-
-**Alzheimer’s disease classification based on brain region-to-sample graph convolutional network** \
-*Zhi Yang, Wenya Liu, Haitao Gan, Zhongwei Huang, Ran Zhou, Ming Shi* \
-[Biomedical Signal Processing and Control 2024] \
-[[Paper](https://doi.org/10.1016/j.bspc.2024.106589)]
-
----
 
 ### Interpretable pooling / readout
 *4 studies*
@@ -393,7 +376,7 @@ Each of the **85 included studies** is listed once, under the primary explainabi
 ---
 
 ### Other / unspecified
-*18 studies*
+*21 studies*
 
 **Anatomy-Guided Multimodal Graph Networks for Alzheimer’s Disease: Integrative Analysis of Cross-Modal Brain Connectivity Signatures** \
 *Wenzheng Hu, Zhenghua Guan, Peng Yang, Jiaqiang Li, Yi Liu, Shushen Gan, Tuo Cai, Ao Zhang, Tengda Zhang, Junlong Qu, Shaolong Wang, Gege Cai, Xiang Dong, Tianfu Wang, Baiying Lei* \
@@ -484,6 +467,21 @@ Each of the **85 included studies** is listed once, under the primary explainabi
 *Huy-Dung Nguyen, Michaël Clément, Boris Mansencal, Pierrick Coupé* \
 [Lect. Notes Comput. Sci. 2021] \
 [[Paper](https://doi.org/10.1007/978-3-030-87444-5_3)]
+
+**Alzheimer’s disease classification based on brain region-to-sample graph convolutional network** \
+*Zhi Yang, Wenya Liu, Haitao Gan, Zhongwei Huang, Ran Zhou, Ming Shi* \
+[Biomedical Signal Processing and Control 2024] \
+[[Paper](https://doi.org/10.1016/j.bspc.2024.106589)]
+
+**Regularized spatio-temporal weighted graph convolution network based on multimodal fusion for mild cognitive impairment detection** \
+*Yanan Wu, Yihong Dong, Yuehan Wu* \
+[Expert Systems with Applications 2026] \
+[[Paper](https://doi.org/10.1016/j.eswa.2025.131003)]
+
+**Two-Dimensional Latent Space Manifold of Brain Connectomes Across the Spectrum of Clinical Cognitive Decline** \
+*Gunes Bayir, Demet Yuksel Dal, Emre Hari, Ulas Ay, Hakan Gurvit, Alkan Kabakcioglu, Burak Acar* \
+[Bioengineering-Basel 2025] \
+[[Paper](https://doi.org/10.3390/bioengineering12080819)]
 
 ---
 
