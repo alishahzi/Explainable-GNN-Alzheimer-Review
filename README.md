@@ -23,7 +23,7 @@ Contributions are welcome. Please open a pull request if you identify new releva
 Each of the **85 included studies** is listed once, under the primary explainability method it uses. `[[Code]]` links are shown for the **27 studies** that released source code.
 
 ### Attention-based
-*32 studies*
+*31 studies*
 
 **A multimodal Alzheimer's disease diagnosis model with fusion of cross-modal attention and graph attention** \
 *Shengbin Liang, Yuting Chen, Yitong Zhang, Weiwei Liu, Yunhui Li, Canyu Liang, Chenxi Ma, Feng Gu* \
@@ -39,11 +39,6 @@ Each of the **85 included studies** is listed once, under the primary explainabi
 *Min Zhu, Xianhua Zeng, Jianhua Gong, Yixin Xiang* \
 [Biomedical Signal Processing and Control 2026] \
 [[Paper](https://doi.org/10.1016/j.bspc.2025.109105)] [[Code](https://github.com/zm-123-DEL/main)]
-
-**Early Alzheimer’s disease classification via structure and feature-based graph attention network from multi-center data** \
-*Nina Cheng, Gai Li, Yu Liang, Yali Qiu, Xuegang Song, Huoyou Hu, Ee-Leng Tan, Tianfu Wang, Shuqiang Wang, Xiaohua Xiao, Shijie Zhao, Baiying Lei* \
-[Neural Networks 2026] \
-[[Paper](https://doi.org/10.1016/j.neunet.2025.108530)] [[Code](https://github.com/nina-0420/SFGAN)]
 
 **Neuro-SpikeNet: Optimized Spiking Graph and Knowledge-Aware Networks for High-Precision EEG-Based Alzheimer’s Diagnosis** \
 *T. Rajesh Kumar, Krishna Prakash Arunachalam, V. Deepak, Elangovan Muniyandy* \
@@ -376,7 +371,7 @@ Each of the **85 included studies** is listed once, under the primary explainabi
 ---
 
 ### Other / unspecified
-*21 studies*
+*22 studies*
 
 **Anatomy-Guided Multimodal Graph Networks for Alzheimer’s Disease: Integrative Analysis of Cross-Modal Brain Connectivity Signatures** \
 *Wenzheng Hu, Zhenghua Guan, Peng Yang, Jiaqiang Li, Yi Liu, Shushen Gan, Tuo Cai, Ao Zhang, Tengda Zhang, Junlong Qu, Shaolong Wang, Gege Cai, Xiang Dong, Tianfu Wang, Baiying Lei* \
@@ -387,6 +382,11 @@ Each of the **85 included studies** is listed once, under the primary explainabi
 *Xuegang Song, Kaixiang Shu, Peng Yang, Cheng Zhao, Feng Zhou, Alejandro F Frangi, Jiuwen Cao, Xiaohua Xiao, Shuqiang Wang, Tianfu Wang, Baiying Lei* \
 [Medical Image Analysis 2026] \
 [[Paper](https://doi.org/10.1016/j.media.2025.103794)] [[Code](https://github.com/Xuegang-S)]
+
+**Early Alzheimer’s disease classification via structure and feature-based graph attention network from multi-center data** \
+*Nina Cheng, Gai Li, Yu Liang, Yali Qiu, Xuegang Song, Huoyou Hu, Ee-Leng Tan, Tianfu Wang, Shuqiang Wang, Xiaohua Xiao, Shijie Zhao, Baiying Lei* \
+[Neural Networks 2026] \
+[[Paper](https://doi.org/10.1016/j.neunet.2025.108530)] [[Code](https://github.com/nina-0420/SFGAN)]
 
 **GraSTI-ACL: Graph spatial–temporal infomax with adversarial contrastive learning for brain disorders diagnosis based on resting-state fMRI** \
 *Biao He, Erni Ji, Xiaofen Zong, Zhen Liang, Gan Huang, Li Zhang* \
