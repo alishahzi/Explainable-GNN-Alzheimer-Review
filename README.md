@@ -2,7 +2,7 @@
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-success.svg)](https://creativecommons.org/licenses/by/4.0/) ![Studies](https://img.shields.io/badge/Included%20studies-85-1f77b4) ![Reporting](https://img.shields.io/badge/Reporting-PRISMA--ScR-2F5597)
 
-A curated list of the 85 peer-reviewed studies included in our PRISMA-ScR scoping review, *Explainable Graph Neural Networks in Alzheimer’s Disease Neuroimaging: A Scoping Review of Methods, Biomarkers, and Clinical Interpretability* (*Medical Image Analysis*, submitted, 2026). The studies are grouped according to their primary explainability method.
+A curated list of the 85 peer-reviewed studies included in our PRISMA-ScR scoping review, *Explainable Graph Neural Networks in Alzheimer’s Disease Neuroimaging: A Scoping Review of Methods, Biomarkers, and Clinical Interpretability* (*Artificial Intelligence Review*, submitted, 2026). The studies are grouped according to their primary explainability method.
 
 Contributions are welcome. Please open a pull request if you identify new relevant studies.
 
