@@ -2,7 +2,7 @@
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-success.svg)](https://creativecommons.org/licenses/by/4.0/) ![Studies](https://img.shields.io/badge/Included%20studies-85-1f77b4) ![Reporting](https://img.shields.io/badge/Reporting-PRISMA--ScR-2F5597)
 
-A curated list of the 85 peer-reviewed studies included in our PRISMA-ScR scoping review, *Explainable Graph Neural Networks in Alzheimer’s Disease Neuroimaging: A Scoping Review of Methods, Biomarkers, and Clinical Interpretability* (*Artificial Intelligence Review*, submitted, 2026). The studies are grouped according to their primary explainability method.
+A curated list of the 85 peer-reviewed studies included in our PRISMA-ScR scoping review, *Explainable Graph Neural Networks in Alzheimer’s Disease Neuroimaging: A Scoping Review of Methods, Evaluation, and Open Challenges* (*Artificial Intelligence Review*, submitted, 2026). The studies are grouped according to their primary explainability method.
 
 Contributions are welcome. Please open a pull request if you identify new relevant studies.
 
@@ -20,7 +20,7 @@ Contributions are welcome. Please open a pull request if you identify new releva
 
 ## Papers by explainability method
 
-Each of the **85 included studies** is listed once, under the primary explainability method it uses. `[[Code]]` links are shown for the **27 studies** that released source code.
+Each of the **85 included studies** is listed once, under the primary explainability method it uses. Section counts therefore reflect each study's primary method; the review (Figure 6) counts all explainability methods used, so a study may appear in more than one category there. `[[Code]]` links are shown for the **27 studies** that reported a source-code repository.
 
 ### Attention-based
 *31 studies*
@@ -57,7 +57,7 @@ Each of the **85 included studies** is listed once, under the primary explainabi
 
 **Dynamic Adjacency Matrix Learning and Multi-Order Random Walk Aggregation for Alzheimer's Disease Diagnosis From Resting-State fMRI** \
 *Zhaoyang Guan, Jierui Li, Yuxin Liu, Xianrui Shan* \
-[Ieee Access 2025] \
+[IEEE Access 2025] \
 [[Paper](https://doi.org/10.1109/ACCESS.2025.3587286)]
 
 **Exploring Multiconnectivity and Subdivision Functions of Brain Network via Heterogeneous Graph Network for Cognitive Disorder Identification** \
@@ -106,7 +106,7 @@ Each of the **85 included studies** is listed once, under the primary explainabi
 [[Paper](https://doi.org/10.1016/j.array.2025.100415)]
 
 **Multimodal Deep Learning-Based EEG Health Scoring Model for Mild Cognitive Impairment** \
-*X. Wu, Q. Huang, Y. Liu, X. Dong, H. Liu, D. Wen* \
+*Xiaotian Wu, Qun Huang, Yanli Liu, Xianling Dong, Haining Liu, Dong Wen* \
 [IFAC-PapersOnLine 2025] \
 [[Paper](https://doi.org/10.1016/j.ifacol.2025.12.560)]
 
@@ -122,7 +122,7 @@ Each of the **85 included studies** is listed once, under the primary explainabi
 
 **Disentangled Attention Graph Neural Network for Alzheimer’s Disease Diagnosis** \
 *Gurur Gamgam, Alkan Kabakcioglu, Demet Yüksel Dal, Burak Acar* \
-[Medical Image Computing and Computer Assisted Intervention – MICCAI 2024 2024] \
+[Medical Image Computing and Computer Assisted Intervention – MICCAI 2024] \
 [[Paper](https://doi.org/10.1007/978-3-031-72117-5_21)] [[Code](https://github.com/gururgg/DAGNN)]
 
 **Graph Convolutional Network With Self-Supervised Learning for Brain Disease Classification** \
@@ -157,12 +157,12 @@ Each of the **85 included studies** is listed once, under the primary explainabi
 
 **Dynamic Structural Brain Network Construction by Hierarchical Prototype Embedding GCN Using T1-MRI** \
 *Yilin Leng, Wenju Cui, Chen Bai, Zirui Chen, Yanyan Zheng, Jian Zheng* \
-[Medical Image Computing and Computer Assisted Intervention – MICCAI 2023 2023] \
+[Medical Image Computing and Computer Assisted Intervention – MICCAI 2023] \
 [[Paper](https://doi.org/10.1007/978-3-031-43993-3_12)] [[Code](https://github.com/Leng-10/DH-ProGCN)]
 
 **Mining Fmri Dynamics with Parcellation Prior for Brain Disease Diagnosis** \
 *Xiaozhao Liu, Mianxin Liu, Lang Mei, Yuyao Zhang, Feng Shi, Han Zhang, Dinggang Shen* \
-[2023 Ieee 20th International Symposium on Biomedical Imaging, Isbi 2023] \
+[2023 IEEE 20th International Symposium on Biomedical Imaging (ISBI) 2023] \
 [[Paper](https://doi.org/10.1109/ISBI53787.2023.10230391)]
 
 **Multicenter and Multichannel Pooling GCN for Early AD Diagnosis Based on Dual-Modality Fused Brain Network** \
@@ -172,13 +172,15 @@ Each of the **85 included studies** is listed once, under the primary explainabi
 
 **Sparse Interpretation of Graph Convolutional Networks for Multi-modal Diagnosis of Alzheimer’s Disease** \
 *Houliang Zhou, Yu Zhang, Brian Y. Chen, Li Shen, Lifang He* \
-[Medical Image Computing and Computer Assisted Intervention – MICCAI 2022 2022] \
+[Medical Image Computing and Computer Assisted Intervention – MICCAI 2022] \
 [[Paper](https://doi.org/10.1007/978-3-031-16452-1_45)]
 
 **Attention-Guided Deep Graph Neural Network for Longitudinal Alzheimer’s Disease Analysis** \
 *Junbo Ma, Xiaofeng Zhu, Defu Yang, Jiazhou Chen, Guorong Wu* \
-[Medical Image Computing and Computer Assisted Intervention – MICCAI 2020 2020] \
+[Medical Image Computing and Computer Assisted Intervention – MICCAI 2020] \
 [[Paper](https://doi.org/10.1007/978-3-030-59728-3_38)]
+
+---
 
 ### Interpretable pooling / readout
 *4 studies*
@@ -210,7 +212,7 @@ Each of the **85 included studies** is listed once, under the primary explainabi
 
 **BrainPrompt: Multi-level Brain Prompt Enhancement for Neurological Condition Identification** \
 *Jiaxing Xu, Kai He, Yue Tang, Wei Li, Mengcheng Lan, Xia Dong, Yiping Ke, Mengling Feng* \
-[Medical Image Computing and Computer Assisted Intervention – MICCAI 2025 2026] \
+[Medical Image Computing and Computer Assisted Intervention – MICCAI 2025] \
 [[Paper](https://doi.org/10.1007/978-3-032-05162-2_17)] [[Code](https://github.com/AngusMonroe/BrainPrompt)]
 
 **BIGFormer: A Graph Transformer With Local Structure Awareness for Diagnosis and Pathogenesis Identification of Alzheimer's Disease Using Imaging Genetic Data** \
@@ -230,7 +232,7 @@ Each of the **85 included studies** is listed once, under the primary explainabi
 
 **Multi-order Simplex-Based Graph Neural Network for Brain Network Analysis** \
 *Yechan Hwang, Soojin Hwang, Guorong Wu, Won Hwa Kim* \
-[Medical Image Computing and Computer Assisted Intervention – MICCAI 2024 2024] \
+[Medical Image Computing and Computer Assisted Intervention – MICCAI 2024] \
 [[Paper](https://doi.org/10.1007/978-3-031-72086-4_50)]
 
 **Stage Detection of Mild Cognitive Impairment: Region-dependent Graph Representation Learning on Brain Morphable Meshes** \
@@ -265,7 +267,7 @@ Each of the **85 included studies** is listed once, under the primary explainabi
 
 **Interpretation of Brain Morphology in Association to Alzheimer's Disease Dementia Classification Using Graph Convolutional Networks on Triangulated Meshes** \
 *Emanuel A. Azcona, Pierre Besson, Yunan Wu, Arjun Punjabi, Adam Martersteck, Amil Dravid, Todd B. Parrish, S. Kathleen Bandt, Aggelos K. Katsaggelos* \
-[Shape in Medical Imaging, Shapemi 2020 2020] \
+[Shape in Medical Imaging (ShapeMI) 2020] \
 [[Paper](https://doi.org/10.1007/978-3-030-61056-2_8)]
 
 ---
@@ -315,7 +317,7 @@ Each of the **85 included studies** is listed once, under the primary explainabi
 
 **Self-guided Knowledge-Injected Graph Neural Network for Alzheimer’s Diseases** \
 *Zhepeng Wang, Runxue Bao, Yawen Wu, Guodong Liu, Lei Yang, Liang Zhan, Feng Zheng, Weiwen Jiang, Yanfu Zhang* \
-[Medical Image Computing and Computer Assisted Intervention – MICCAI 2024 2024] \
+[Medical Image Computing and Computer Assisted Intervention – MICCAI 2024] \
 [[Paper](https://doi.org/10.1007/978-3-031-72069-7_36)]
 
 **Sparse Graph Representation Learning Based on Reinforcement Learning for Personalized Mild Cognitive Impairment (MCI) Diagnosis** \
@@ -325,7 +327,7 @@ Each of the **85 included studies** is listed once, under the primary explainabi
 
 **Trustworthy Enhanced Multi-view Multi-modal Alzheimer's Disease Prediction with Brain-wide Imaging Transcriptomics Data** \
 *Shan Cong, Zhoujie Fan, Hongwei Liu, Yinghan Zhang, Xin Wang, Haoran Luo, Xiaohui Yao* \
-[2024 Ieee International Conference on Bioinformatics and Biomedicine, Bibm 2024] \
+[2024 IEEE International Conference on Bioinformatics and Biomedicine (BIBM) 2024] \
 [[Paper](https://doi.org/10.1109/BIBM62325.2024.10822319)] [[Code](https://github.com/Yaolab-fantastic/TMM)]
 
 **An Evolving Hypergraph Convolutional Network for the Diagnosis of Alzheimer's Disease** \
@@ -365,7 +367,7 @@ Each of the **85 included studies** is listed once, under the primary explainabi
 
 **BDHT: Generative AI Enables Causality Analysis for Mild Cognitive Impairment** \
 *Qiankun Zuo, Ling Chen, Yanyan Shen, Michael Kwok-Po Ng, Baiying Lei, Shuqiang Wang* \
-[Ieee Transactions on Automation Science and Engineering 2025] \
+[IEEE Transactions on Automation Science and Engineering 2025] \
 [[Paper](https://doi.org/10.1109/TASE.2024.3425949)] [[Code](https://github.com/zookhbue/BDHT)]
 
 ---
@@ -375,7 +377,7 @@ Each of the **85 included studies** is listed once, under the primary explainabi
 
 **Anatomy-Guided Multimodal Graph Networks for Alzheimer’s Disease: Integrative Analysis of Cross-Modal Brain Connectivity Signatures** \
 *Wenzheng Hu, Zhenghua Guan, Peng Yang, Jiaqiang Li, Yi Liu, Shushen Gan, Tuo Cai, Ao Zhang, Tengda Zhang, Junlong Qu, Shaolong Wang, Gege Cai, Xiang Dong, Tianfu Wang, Baiying Lei* \
-[Medical Image Computing and Computer Assisted Intervention – MICCAI 2025 2026] \
+[Medical Image Computing and Computer Assisted Intervention – MICCAI 2025] \
 [[Paper](https://doi.org/10.1007/978-3-032-05162-2_7)]
 
 **Developing a knowledge-guided federated graph attention learning network with a diffusion module to diagnose Alzheimer’s disease** \
@@ -398,6 +400,11 @@ Each of the **85 included studies** is listed once, under the primary explainabi
 [Biomedical Signal Processing and Control 2026] \
 [[Paper](https://doi.org/10.1016/j.bspc.2025.108729)]
 
+**Regularized spatio-temporal weighted graph convolution network based on multimodal fusion for mild cognitive impairment detection** \
+*Yanan Wu, Yihong Dong, Yuehan Wu* \
+[Expert Systems with Applications 2026] \
+[[Paper](https://doi.org/10.1016/j.eswa.2025.131003)]
+
 **Community Graph Convolution Neural Network for Alzheimer’s Disease Classification and Pathogenetic Factors Identification** \
 *Xia-An Bi, Ke Chen, Siyu Jiang, Sheng Luo, Wenyan Zhou, Zhaoxu Xing, Luyun Xu, Zhengliang Liu, Tianming Liu* \
 [IEEE Transactions on Neural Networks and Learning Systems 2025] \
@@ -418,10 +425,20 @@ Each of the **85 included studies** is listed once, under the primary explainabi
 [Neurocomputing 2025] \
 [[Paper](https://doi.org/10.1016/j.neucom.2024.129025)]
 
+**Two-Dimensional Latent Space Manifold of Brain Connectomes Across the Spectrum of Clinical Cognitive Decline** \
+*Gunes Bayir, Demet Yuksel Dal, Emre Hari, Ulas Ay, Hakan Gurvit, Alkan Kabakcioglu, Burak Acar* \
+[Bioengineering-Basel 2025] \
+[[Paper](https://doi.org/10.3390/bioengineering12080819)]
+
 **Jointly constrained group sparse connectivity representation improves early diagnosis of Alzheimer’s disease on routinely acquired T1-weighted imaging-based brain network** \
 *Chuanzhen Zhu, Honglun Li, Zhiwei Song, Minbo Jiang, Limei Song, Lin Li, Xuan Wang, Qiang Zheng* \
 [Health Information Science and Systems 2024] \
 [[Paper](https://doi.org/10.1007/s13755-023-00269-0)]
+
+**Alzheimer’s disease classification based on brain region-to-sample graph convolutional network** \
+*Zhi Yang, Wenya Liu, Haitao Gan, Zhongwei Huang, Ran Zhou, Ming Shi* \
+[Biomedical Signal Processing and Control 2024] \
+[[Paper](https://doi.org/10.1016/j.bspc.2024.106589)]
 
 **Explainable and programmable hypergraph convolutional network for imaging genetics data fusion** \
 *Xia-an Bi, Sheng Luo, Siyu Jiang, Yu Wang, Zhaoxu Xing, Luyun Xu* \
@@ -441,11 +458,11 @@ Each of the **85 included studies** is listed once, under the primary explainabi
 **Towards better interpretable and generalizable AD detection using collective artificial intelligence** \
 *Huy-Dung Nguyen, Michaël Clément, Boris Mansencal, Pierrick Coupé* \
 [Computerized Medical Imaging and Graphics: The Official Journal of the Computerized Medical Imaging Society 2023] \
-[[Paper](https://doi.org/10.1016/j.compmedimag.2022.102171)] [[Code](https://github.com/aramis-lab/clinicadl)]
+[[Paper](https://doi.org/10.1016/j.compmedimag.2022.102171)]
 
 **Uncovering Structural-Functional Coupling Alterations for Neurodegenerative Diseases** \
 *Tingting Dan, Minjeong Kim, Won Hwa Kim, Guorong Wu* \
-[Medical Image Computing and Computer Assisted Intervention – MICCAI 2023 2023] \
+[Medical Image Computing and Computer Assisted Intervention – MICCAI 2023] \
 [[Paper](https://doi.org/10.1007/978-3-031-43898-1_9)]
 
 **Unsupervised contrastive graph learning for resting-state functional MRI analysis and brain disorder detection** \
@@ -455,7 +472,7 @@ Each of the **85 included studies** is listed once, under the primary explainabi
 
 **Dual-Graph Learning Convolutional Networks for Interpretable Alzheimer’s Disease Diagnosis** \
 *Tingsong Xiao, Lu Zeng, Xiaoshuang Shi, Xiaofeng Zhu, Guorong Wu* \
-[Medical Image Computing and Computer Assisted Intervention – MICCAI 2022 2022] \
+[Medical Image Computing and Computer Assisted Intervention – MICCAI 2022] \
 [[Paper](https://doi.org/10.1007/978-3-031-16452-1_39)] [[Code](https://github.com/xiaotingsong/dGLCN)]
 
 **Interpretable learning based Dynamic Graph Convolutional Networks for Alzheimer’s Disease analysis** \
@@ -465,23 +482,8 @@ Each of the **85 included studies** is listed once, under the primary explainabi
 
 **Deep Grading Based on Collective Artificial Intelligence for AD Diagnosis and Prognosis** \
 *Huy-Dung Nguyen, Michaël Clément, Boris Mansencal, Pierrick Coupé* \
-[Lect. Notes Comput. Sci. 2021] \
+[Interpretability of Machine Intelligence in Medical Image Computing (iMIMIC), MICCAI 2021 Workshops 2021] \
 [[Paper](https://doi.org/10.1007/978-3-030-87444-5_3)]
-
-**Alzheimer’s disease classification based on brain region-to-sample graph convolutional network** \
-*Zhi Yang, Wenya Liu, Haitao Gan, Zhongwei Huang, Ran Zhou, Ming Shi* \
-[Biomedical Signal Processing and Control 2024] \
-[[Paper](https://doi.org/10.1016/j.bspc.2024.106589)]
-
-**Regularized spatio-temporal weighted graph convolution network based on multimodal fusion for mild cognitive impairment detection** \
-*Yanan Wu, Yihong Dong, Yuehan Wu* \
-[Expert Systems with Applications 2026] \
-[[Paper](https://doi.org/10.1016/j.eswa.2025.131003)]
-
-**Two-Dimensional Latent Space Manifold of Brain Connectomes Across the Spectrum of Clinical Cognitive Decline** \
-*Gunes Bayir, Demet Yuksel Dal, Emre Hari, Ulas Ay, Hakan Gurvit, Alkan Kabakcioglu, Burak Acar* \
-[Bioengineering-Basel 2025] \
-[[Paper](https://doi.org/10.3390/bioengineering12080819)]
 
 ---
 
