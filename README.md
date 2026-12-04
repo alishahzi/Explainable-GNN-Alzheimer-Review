@@ -20,7 +20,7 @@ Contributions are welcome. Please open a pull request if you identify new releva
 
 ## Papers by explainability method
 
-Each of the **85 included studies** is listed once, under the primary explainability method it uses. Section counts therefore reflect each study's primary method; the review (Figure 6) counts all explainability methods used, so a study may appear in more than one category there. `[[Code]]` links are shown for the **27 studies** that reported a source-code repository.
+Each of the **85 included studies** is listed once, under the primary explainability method it uses. Section counts therefore reflect each study's primary method; the review (Figure 6) counts all explainability methods used, so a study may appear in more than one category there. `[[Code]]` links are shown for the **26 studies** with a public code repository (25 stated in the paper, 1 identified independently).
 
 ### Attention-based
 *31 studies*
@@ -153,7 +153,7 @@ Each of the **85 included studies** is listed once, under the primary explainabi
 **Classification of Brain Disorders in rs-fMRI via Local-to-Global Graph Neural Networks** \
 *Hao Zhang, Ran Song, Liping Wang, Lin Zhang, Dawei Wang, Cong Wang, Wei Zhang* \
 [IEEE Transactions on Medical Imaging 2023] \
-[[Paper](https://doi.org/10.1109/TMI.2022.3219260)]
+[[Paper](https://doi.org/10.1109/TMI.2022.3219260)] [[Code](https://github.com/cnuzh/LG-GNN)]
 
 **Dynamic Structural Brain Network Construction by Hierarchical Prototype Embedding GCN Using T1-MRI** \
 *Yilin Leng, Wenju Cui, Chen Bai, Zirui Chen, Yanyan Zheng, Jian Zheng* \
@@ -303,7 +303,7 @@ Each of the **85 included studies** is listed once, under the primary explainabi
 ---
 
 ### Perturbation / masking
-*7 studies*
+*6 studies*
 
 **An enhanced graph convolutional network with bidirectional cooperative cross-attention for early diagnosis of Alzheimer’s disease using multi-scale functional connectivity and structural connectivity** \
 *Yanan Wei, Zhenpeng Chen, Bin Jing, Yilu Shou, Ruijuan Dong, Beier Qi, Haiyun Li* \
@@ -335,11 +335,6 @@ Each of the **85 included studies** is listed once, under the primary explainabi
 [Diagnostics 2022] \
 [[Paper](https://doi.org/10.3390/diagnostics12112632)]
 
-**Graph convolutional network with sample and feature weights for Alzheimer’s disease diagnosis** \
-*Lu Zeng, Hengxin Li, Tingsong Xiao, Fumin Shen, Zhi Zhong* \
-[Information Processing \& Management 2022] \
-[[Paper](https://doi.org/10.1016/j.ipm.2022.102952)]
-
 ---
 
 ### SHAP
@@ -368,12 +363,12 @@ Each of the **85 included studies** is listed once, under the primary explainabi
 **BDHT: Generative AI Enables Causality Analysis for Mild Cognitive Impairment** \
 *Qiankun Zuo, Ling Chen, Yanyan Shen, Michael Kwok-Po Ng, Baiying Lei, Shuqiang Wang* \
 [IEEE Transactions on Automation Science and Engineering 2025] \
-[[Paper](https://doi.org/10.1109/TASE.2024.3425949)] [[Code](https://github.com/zookhbue/BDHT)]
+[[Paper](https://doi.org/10.1109/TASE.2024.3425949)]
 
 ---
 
 ### Other / unspecified
-*22 studies*
+*23 studies*
 
 **Anatomy-Guided Multimodal Graph Networks for Alzheimer’s Disease: Integrative Analysis of Cross-Modal Brain Connectivity Signatures** \
 *Wenzheng Hu, Zhenghua Guan, Peng Yang, Jiaqiang Li, Yi Liu, Shushen Gan, Tuo Cai, Ao Zhang, Tengda Zhang, Junlong Qu, Shaolong Wang, Gege Cai, Xiang Dong, Tianfu Wang, Baiying Lei* \
@@ -469,6 +464,11 @@ Each of the **85 included studies** is listed once, under the primary explainabi
 *Xiaochuan Wang, Ying Chu, Qianqian Wang, Liang Cao, Lishan Qiao, Limei Zhang, Mingxia Liu* \
 [Human Brain Mapping 2023] \
 [[Paper](https://doi.org/10.1002/hbm.26469)] [[Code](https://github.com/xiaochuanwang-1005/UCGL)]
+
+**Graph convolutional network with sample and feature weights for Alzheimer’s disease diagnosis** \
+*Lu Zeng, Hengxin Li, Tingsong Xiao, Fumin Shen, Zhi Zhong* \
+[Information Processing \& Management 2022] \
+[[Paper](https://doi.org/10.1016/j.ipm.2022.102952)]
 
 **Dual-Graph Learning Convolutional Networks for Interpretable Alzheimer’s Disease Diagnosis** \
 *Tingsong Xiao, Lu Zeng, Xiaoshuang Shi, Xiaofeng Zhu, Guorong Wu* \
